@@ -9,7 +9,7 @@ Build a complete, original roguelike deckbuilder game that plays offline in a de
 ## Run it
 
 ```sh
-node
+node main.ts
 ```
 
 ---
